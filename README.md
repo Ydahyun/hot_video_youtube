@@ -5,23 +5,23 @@
 ![gold](https://media.tenor.com/your-gif-id.gif)
 
 
-**1.** ![thumbnail](https://i.ytimg.com/vi/XL94EDMvGEI/default.jpg)
-[GOOD MOURNING (Feat. BE'O)](https://youtube.com/watch?v=XL94EDMvGEI) - ASH ISLAND - Topic (74,262회)
+**1.** ![thumbnail](https://i.ytimg.com/vi/PhosUTeQREA/default.jpg)
+[Tell Me It′s Okay](https://youtube.com/watch?v=PhosUTeQREA) - Hajin - Topic (183,211회)
 
-**2.** ![thumbnail](https://i.ytimg.com/vi/lw5QpAdo3WI/default.jpg)
-[아니 마블 진짜 미치셨어요..? ≪어벤져스: 둠스데이≫ 메인 예고편 나노 분석 3탄 & 떡밥 총정리](https://youtube.com/watch?v=lw5QpAdo3WI) - 무비띵크_Movie Think (1,353,310회)
+**2.** ![thumbnail](https://i.ytimg.com/vi/dIuYjuKek4A/default.jpg)
+[[최종화 예고] 마지막 작전의 막이 오른다. 5인이 처음 만났던 그곳, 경성역에서.](https://youtube.com/watch?v=dIuYjuKek4A) - tvN DRAMA (613,717회)
 
 **3.** ![thumbnail](https://i.ytimg.com/vi/QZ5EUvxQ64I/default.jpg)
-[와...≪검 강화하는 게임≫ 최종 끝판왕 검 299강 만들었습니다ㄷㄷ](https://youtube.com/watch?v=QZ5EUvxQ64I) - 혜안 (362,884회)
+[와...≪검 강화하는 게임≫ 최종 끝판왕 검 299강 만들었습니다ㄷㄷ](https://youtube.com/watch?v=QZ5EUvxQ64I) - 혜안 (982,145회)
 
-**4.** ![thumbnail](https://i.ytimg.com/vi/43q6YrF4IOg/default.jpg)
-[KISS N TELL (English Version)](https://youtube.com/watch?v=43q6YrF4IOg) - aespa - Topic (136,110회)
+**4.** ![thumbnail](https://i.ytimg.com/vi/XL94EDMvGEI/default.jpg)
+[GOOD MOURNING (Feat. BE'O)](https://youtube.com/watch?v=XL94EDMvGEI) - ASH ISLAND - Topic (129,246회)
 
-**5.** ![thumbnail](https://i.ytimg.com/vi/Oae1ZnQ15gQ/default.jpg)
-[[어벤져스: 둠스데이] 메인 예고편](https://youtube.com/watch?v=Oae1ZnQ15gQ) - MarvelKorea (6,448,526회)
+**5.** ![thumbnail](https://i.ytimg.com/vi/4acTxQ4o_iE/default.jpg)
+[마블이 또 깠습니다.. ≪어벤져스: 둠스데이≫ 신규 예고편 나노 분석 & 떡밥 총정리](https://youtube.com/watch?v=4acTxQ4o_iE) - 무비띵크_Movie Think (498,074회)
 
 
 ---
-⏳ 마지막 업데이트: 2026-11-28 15:08 UTC
+⏳ 마지막 업데이트: 2026-11-29 15:11 UTC
 
 Powered by [YouTube Data API](https://developers.google.com/youtube/v3/docs/videos/list) · 자동화 봇
