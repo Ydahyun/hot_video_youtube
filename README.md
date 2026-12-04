@@ -5,23 +5,23 @@
 ![gold](https://media.tenor.com/your-gif-id.gif)
 
 
-**1.** ![thumbnail](https://i.ytimg.com/vi/djeymlHkHEo/default.jpg)
-[My Wish](https://youtube.com/watch?v=djeymlHkHEo) - D.O. - Topic (343,244회)
+**1.** ![thumbnail](https://i.ytimg.com/vi/12s3TIigzeI/default.jpg)
+[Love is Blind (Feat. Jung Kook of BTS)](https://youtube.com/watch?v=12s3TIigzeI) - CODE KUNST - Topic (3,333,078회)
 
-**2.** ![thumbnail](https://i.ytimg.com/vi/k6xDu0E5_aw/default.jpg)
-[토르가 진짜 미쳤습니다.. ≪어벤져스: 둠스데이≫ 메인 예고편 나노 분석 4탄 & 댓글 떡밥 총정리](https://youtube.com/watch?v=k6xDu0E5_aw) - 무비띵크_Movie Think (974,481회)
+**2.** ![thumbnail](https://i.ytimg.com/vi/WsSSjE8uPKo/default.jpg)
+[마블 아이언맨 | 공식 공개 트레일러](https://youtube.com/watch?v=WsSSjE8uPKo) - ElectronicArtsKorea (564,605회)
 
-**3.** ![thumbnail](https://i.ytimg.com/vi/z83qYDfH1AQ/default.jpg)
-[결국 대회에서 나와버린 치명적인 실수 | 멸망전 본선 | 멸망전 EP.12](https://youtube.com/watch?v=z83qYDfH1AQ) - 클리드 (309,817회)
+**3.** ![thumbnail](https://i.ytimg.com/vi/JaqpQie_9ao/default.jpg)
+[교도소가 생긴 마인크래프트 서버 생존기](https://youtube.com/watch?v=JaqpQie_9ao) - 코마 (193,006회)
 
-**4.** ![thumbnail](https://i.ytimg.com/vi/rhpcH2IwNYg/default.jpg)
-[The Guest](https://youtube.com/watch?v=rhpcH2IwNYg) - AKMU - Topic (282,890회)
+**4.** ![thumbnail](https://i.ytimg.com/vi/2zg2_mUQjEM/default.jpg)
+[When You Miss Me](https://youtube.com/watch?v=2zg2_mUQjEM) - PATEKO - Topic (146,217회)
 
-**5.** ![thumbnail](https://i.ytimg.com/vi/csBdXFyENq4/default.jpg)
-[현혹 | 티저 예고편 | 디즈니+](https://youtube.com/watch?v=csBdXFyENq4) - Disney Plus Korea 디즈니 플러스 코리아 (753,845회)
+**5.** ![thumbnail](https://i.ytimg.com/vi/za6HL_YiM7Y/default.jpg)
+[[어벤져스: 둠스데이] 마침내 시작된 예매 전쟁](https://youtube.com/watch?v=za6HL_YiM7Y) - MarvelKorea (474,633회)
 
 
 ---
-⏳ 마지막 업데이트: 2026-12-03 06:23 UTC
+⏳ 마지막 업데이트: 2026-12-04 14:24 UTC
 
 Powered by [YouTube Data API](https://developers.google.com/youtube/v3/docs/videos/list) · 자동화 봇
