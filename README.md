@@ -5,23 +5,23 @@
 ![gold](https://media.tenor.com/your-gif-id.gif)
 
 
-**1.** ![thumbnail](https://i.ytimg.com/vi/JKtfFMmOsFc/default.jpg)
-[GO WITH THE FLOW (Feat. BewhY)](https://youtube.com/watch?v=JKtfFMmOsFc) - Sik-K - Topic (80,168회)
+**1.** ![thumbnail](https://i.ytimg.com/vi/TQLVa3iVtTw/default.jpg)
+[OK OK OK (Feat. ZICO)](https://youtube.com/watch?v=TQLVa3iVtTw) - Sik-K - Topic (192,098회)
 
-**2.** ![thumbnail](https://i.ytimg.com/vi/QcBnYpk1VRk/default.jpg)
-[와.. 스파이더맨 어셈블ㄷㄷㄷ ≪스파이더맨: 비욘드 더 유니버스≫ 공식 예고편 모든 떡밥 분석 총정리](https://youtube.com/watch?v=QcBnYpk1VRk) - 무비띵크_Movie Think (386,585회)
+**2.** ![thumbnail](https://i.ytimg.com/vi/mw0y2yOx6Jc/default.jpg)
+[[어벤져스: 둠스데이] 코리아 스페셜 예고편](https://youtube.com/watch?v=mw0y2yOx6Jc) - MarvelKorea (1,129,589회)
 
-**3.** ![thumbnail](https://i.ytimg.com/vi/WkC8iRph1pA/default.jpg)
-[교아가를 품어버린 톰버지｜SLL EP.03](https://youtube.com/watch?v=WkC8iRph1pA) - 튜브김민교 (536,790회)
+**3.** ![thumbnail](https://i.ytimg.com/vi/whrfEucMB9I/default.jpg)
+[김민교의 갈리오를 처음 보고 놀란 감독님｜SLL EP.04](https://youtube.com/watch?v=whrfEucMB9I) - 튜브김민교 (640,935회)
 
-**4.** ![thumbnail](https://i.ytimg.com/vi/o_iqqiJFSyY/default.jpg)
-[Pastel](https://youtube.com/watch?v=o_iqqiJFSyY) - LEE MU JIN - Topic (235,547회)
+**4.** ![thumbnail](https://i.ytimg.com/vi/AdY4Py_RwtM/default.jpg)
+[머무르 - 꿈꾸던 어른이 되었나요? 원곡자 등장?! 노래 한 소절에 난리 난 주변 반응ㄷㄷ](https://youtube.com/watch?v=AdY4Py_RwtM) - 빡다혜dahye (561,940회)
 
-**5.** ![thumbnail](https://i.ytimg.com/vi/_OX8rfM6KNk/default.jpg)
-[《고질라 X 콩: 슈퍼노바》 영화 떴다ㄷㄷ🔥 마블 "어벤져스: 둠스데이"를 소꿉놀이로 만드는, 초대형 우주 몬스터버스 괴수 전쟁 🔥예고편 최초공개🔥](https://youtube.com/watch?v=_OX8rfM6KNk) - 엘플릭스 [LPLIX] (736,623회)
+**5.** ![thumbnail](https://i.ytimg.com/vi/swHAtzZxaSA/default.jpg)
+[위쳐 4: 벼랑 끝에 선 세계 - 첫 공개 트레일러](https://youtube.com/watch?v=swHAtzZxaSA) - 시온 (366,166회)
 
 
 ---
-⏳ 마지막 업데이트: 2026-12-10 22:00 UTC
+⏳ 마지막 업데이트: 2026-12-11 22:56 UTC
 
 Powered by [YouTube Data API](https://developers.google.com/youtube/v3/docs/videos/list) · 자동화 봇
