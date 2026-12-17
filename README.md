@@ -5,23 +5,23 @@
 ![gold](https://media.tenor.com/your-gif-id.gif)
 
 
-**1.** ![thumbnail](https://i.ytimg.com/vi/EjcP7B2FyXU/default.jpg)
-[hayawn day (Prod. hayawn)](https://youtube.com/watch?v=EjcP7B2FyXU) - E.ul - Topic (130,807회)
+**1.** ![thumbnail](https://i.ytimg.com/vi/R7cHKQ2rw7w/default.jpg)
+[Good night (Feat. ASH ISLAND)](https://youtube.com/watch?v=R7cHKQ2rw7w) - BE'O - Topic (141,502회)
 
-**2.** ![thumbnail](https://i.ytimg.com/vi/7pJ9KTuWvpE/default.jpg)
-[[범죄도시5] 2027년 개봉 확정! 런칭 예고편 1 공개](https://youtube.com/watch?v=7pJ9KTuWvpE) - ABOentertainment (584,103회)
+**2.** ![thumbnail](https://i.ytimg.com/vi/4dSnwp8xnGs/default.jpg)
+[≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리](https://youtube.com/watch?v=4dSnwp8xnGs) - 무비띵크_Movie Think (1,300,773회)
 
-**3.** ![thumbnail](https://i.ytimg.com/vi/GUTOE2YiZZk/default.jpg)
-['SLL 최약체?' 교톰사고팀 드디어 대회 출격｜SLL EP.12](https://youtube.com/watch?v=GUTOE2YiZZk) - 튜브김민교 (529,671회)
+**3.** ![thumbnail](https://i.ytimg.com/vi/BgL4UBmyLbg/default.jpg)
+[자기가 죽여놓고 웃고 있어요](https://youtube.com/watch?v=BgL4UBmyLbg) - 괴물쥐 유튜브 (539,445회)
 
-**4.** ![thumbnail](https://i.ytimg.com/vi/8bYeqF9EqN8/default.jpg)
-[After A Long Time](https://youtube.com/watch?v=8bYeqF9EqN8) - Jung Seung Hwan - Topic (184,179회)
+**4.** ![thumbnail](https://i.ytimg.com/vi/TGPA37jWtJg/default.jpg)
+[참을 수 없는 건 이별뿐이라서](https://youtube.com/watch?v=TGPA37jWtJg) - Lee yoon hee - Topic (363,435회)
 
-**5.** ![thumbnail](https://i.ytimg.com/vi/8OKj5R-9u_c/default.jpg)
-[현혹 | 메인 예고편 | 디즈니+](https://youtube.com/watch?v=8OKj5R-9u_c) - Disney Plus Korea 디즈니 플러스 코리아 (964,291회)
+**5.** ![thumbnail](https://i.ytimg.com/vi/7pJ9KTuWvpE/default.jpg)
+[[범죄도시5] 2027년 개봉 확정! 런칭 예고편 1 공개](https://youtube.com/watch?v=7pJ9KTuWvpE) - ABOentertainment (599,234회)
 
 
 ---
-⏳ 마지막 업데이트: 2026-12-16 16:45 UTC
+⏳ 마지막 업데이트: 2026-12-17 12:29 UTC
 
 Powered by [YouTube Data API](https://developers.google.com/youtube/v3/docs/videos/list) · 자동화 봇
