@@ -6,22 +6,22 @@
 
 
 **1.** ![thumbnail](https://i.ytimg.com/vi/cCpBqHKPh-E/default.jpg)
-[[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)](https://youtube.com/watch?v=cCpBqHKPh-E) - AnythingBecomeMoe (1,782,686회)
+[[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)](https://youtube.com/watch?v=cCpBqHKPh-E) - AnythingBecomeMoe (2,986,549회)
 
 **2.** ![thumbnail](https://i.ytimg.com/vi/4dSnwp8xnGs/default.jpg)
-[≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리](https://youtube.com/watch?v=4dSnwp8xnGs) - 무비띵크_Movie Think (1,850,007회)
+[≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리](https://youtube.com/watch?v=4dSnwp8xnGs) - 무비띵크_Movie Think (2,073,875회)
 
-**3.** ![thumbnail](https://i.ytimg.com/vi/ejSmYv1RN2M/default.jpg)
-[미드 김민교 대신 나와서 양학 해버리는 쇼메이커ㄷㄷ｜SLL EP.14](https://youtube.com/watch?v=ejSmYv1RN2M) - 튜브김민교 (747,864회)
+**3.** ![thumbnail](https://i.ytimg.com/vi/9NdvK3yKKL0/default.jpg)
+[증스데이](https://youtube.com/watch?v=9NdvK3yKKL0) - 랄로 (950,647회)
 
 **4.** ![thumbnail](https://i.ytimg.com/vi/M3ubvEQqq-o/default.jpg)
-[영원을 너와 함께](https://youtube.com/watch?v=M3ubvEQqq-o) - 정 점 - Topic (63,518회)
+[영원을 너와 함께](https://youtube.com/watch?v=M3ubvEQqq-o) - 정 점 - Topic (119,905회)
 
-**5.** ![thumbnail](https://i.ytimg.com/vi/6V2t69fq_Uk/default.jpg)
-[✔️ 진짜 끝났다. 어벤져스 : 둠스데이 리뷰 | 메피셜 트레일러](https://youtube.com/watch?v=6V2t69fq_Uk) - 메탈킴 (212,000회)
+**5.** ![thumbnail](https://i.ytimg.com/vi/FN42T38Ok4k/default.jpg)
+[『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3](https://youtube.com/watch?v=FN42T38Ok4k) - MAPPA CHANNEL (2,345,537회)
 
 
 ---
-⏳ 마지막 업데이트: 2026-12-19 11:33 UTC
+⏳ 마지막 업데이트: 2026-12-20 11:42 UTC
 
 Powered by [YouTube Data API](https://developers.google.com/youtube/v3/docs/videos/list) · 자동화 봇
