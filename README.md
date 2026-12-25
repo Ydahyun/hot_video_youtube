@@ -6,22 +6,22 @@
 
 
 **1.** ![thumbnail](https://i.ytimg.com/vi/I0OJc7eKY3E/default.jpg)
-[Love Options](https://youtube.com/watch?v=I0OJc7eKY3E) - Release - Topic (467,904회)
+[Love Options](https://youtube.com/watch?v=I0OJc7eKY3E) - Release - Topic (627,504회)
 
 **2.** ![thumbnail](https://i.ytimg.com/vi/SQiwn2MGL-w/default.jpg)
-[[젤다의 전설] 공식 예고편](https://youtube.com/watch?v=SQiwn2MGL-w) - 소니픽쳐스코리아 (1,814,455회)
+[[젤다의 전설] 공식 예고편](https://youtube.com/watch?v=SQiwn2MGL-w) - 소니픽쳐스코리아 (2,529,587회)
 
-**3.** ![thumbnail](https://i.ytimg.com/vi/gUmk37EoqFM/default.jpg)
-[SLL 4강에서 성사된 상교록｜SLL EP.18](https://youtube.com/watch?v=gUmk37EoqFM) - 튜브김민교 (879,883회)
+**3.** ![thumbnail](https://i.ytimg.com/vi/RHHU3o7XgVE/default.jpg)
+[올라갈게요](https://youtube.com/watch?v=RHHU3o7XgVE) - 랄로 (908,315회)
 
 **4.** ![thumbnail](https://i.ytimg.com/vi/H42iGjz3W4Y/default.jpg)
-[Trying to say goodbye](https://youtube.com/watch?v=H42iGjz3W4Y) - Jeon Sang Keun - Topic (95,195회)
+[Trying to say goodbye](https://youtube.com/watch?v=H42iGjz3W4Y) - Jeon Sang Keun - Topic (164,969회)
 
-**5.** ![thumbnail](https://i.ytimg.com/vi/Tq9fzp-Xf0o/default.jpg)
-[천천히 강렬하게 | 파트 3 예고편 | 넷플릭스](https://youtube.com/watch?v=Tq9fzp-Xf0o) - Netflix Korea 넷플릭스 코리아 (912,770회)
+**5.** ![thumbnail](https://i.ytimg.com/vi/sKyve2d697g/default.jpg)
+[3편 예고편](https://youtube.com/watch?v=sKyve2d697g) - ChaShot차샷 (93,088회)
 
 
 ---
-⏳ 마지막 업데이트: 2026-12-24 13:20 UTC
+⏳ 마지막 업데이트: 2026-12-25 13:08 UTC
 
 Powered by [YouTube Data API](https://developers.google.com/youtube/v3/docs/videos/list) · 자동화 봇
